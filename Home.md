@@ -3,3 +3,4 @@
 3.Spring注解详解2:https://www.cnblogs.com/lyjing/p/8427832.html
 4.java遍历map和list：https://www.cnblogs.com/yeyuchangfeng/p/4539051.html
 5.java bigdecimal加减乘除操作：https://blog.csdn.net/xuwei_net/article/details/81253471
+6.xml封装特殊字符：https://www.cnblogs.com/yelongsan/p/7640946.html
